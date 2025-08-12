@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin Project : Sign-up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="right-container">
+            <div class="upper-section">
+                <p class="call-to-action">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <span class="italic">now</span> to get started.</p>
+                <br>
+                <p>You <span class="italic">know</span> you want to.</p>
+                <form action="/action_page.php" method="post" id="registration-form">
+                    <legend>Let's do this!</legend>
+                    <div class="name-inputs display--flex column--gap">
+                        <div class="first-name-container column">
+                            <label for="first-name">FIRST NAME</label>
+                            <input type="text" name="first-name" id="first-name" minlength="3" maxlength="16">
+                        </div>
+                        <div class="last-name-container column">
+                            <label for="last-name">LAST NAME</label>
+                            <input type="text" name="last-name" id="last-name" minlength="3" maxlength="16">
+                        </div>
+                    </div>
+                    <div class="email-phone-inputs display--flex column--gap">
+                        <div class="email-container column">
+                            <label for="email-input">EMAIL</label>
+                            <input type="email" name="email-input" id="email-input">
+                        </div>
+                        <div class="phone-number-container column">
+                            <label for="phone-number">PHONE NUMBER</label>
+                            <input type="tel" name="phone-number" id="phone-number" minlength="10" maxlength="10">
+                        </div>
+                    </div>
+                    <div class="password-inputs display--flex column--gap">
+                        <div class="password-container column">
+                            <label for="password-input">PASSWORD</label>
+                            <input type="password" name="password-input" id="password-input" minlength="8" maxlength="16">
+                        </div>
+                        <div class="confirm-password-container column">
+                            <label for="confirm-password-input">CONFIRM PASSWORD</label>
+                            <input type="password" name="confirm-password-input" id="confirm-password-input" minlength="8" maxlength="16">
+                        </div>
+                     </div>
+                </form>
+            </div>
+            <div class="lower-section">
+                <button type="submit" form="registration-form">Create Account</button>
+                <p class="sign-in">Already have an account? <a href="http://">Log in</a></p>
+            </div>
+        </div>
+        <div class="left-container">
+            <div class="logo-container">
+                <img src="Logo.png" alt="" width="100">
+                <h1>Karma</h1>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
